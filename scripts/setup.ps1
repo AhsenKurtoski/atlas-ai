@@ -5,7 +5,7 @@
 
 .EXAMPLE
   # Da PowerShell, senza avere il progetto:
-  irm https://raw.githubusercontent.com/Nottra/atlas-ai/main/scripts/setup.ps1 | iex
+  irm https://raw.githubusercontent.com/nottra-dev/atlas-ai/main/scripts/setup.ps1 | iex
 
 .EXAMPLE
   # Dentro al progetto già clonato:
@@ -13,7 +13,7 @@
 #>
 param(
     [string]$Dest = (Join-Path $env:USERPROFILE "ATLAS-AI"),
-    [string]$Repo = "https://github.com/Nottra/atlas-ai.git",
+    [string]$Repo = "https://github.com/nottra-dev/atlas-ai.git",
     [switch]$NoBuild,
     [switch]$Autostart,
     [switch]$SkipBrowser

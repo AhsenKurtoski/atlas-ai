@@ -353,7 +353,7 @@ Altri test utili:
 
 Dopo ogni push su `main`, apri:
 
-<https://github.com/Nottra/atlas-ai/actions>
+<https://github.com/nottra-dev/atlas-ai/actions>
 
 Devono essere verdi tutti i workflow:
 

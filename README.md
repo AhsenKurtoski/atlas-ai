@@ -12,11 +12,11 @@ Assistente AI **family-first** con backend Python/FastAPI + app mobile React Nat
 **Per agenti LLM:** [`AGENTS.md`](AGENTS.md) contiene comandi verificati, mappa del
 repository, trappole note e le regole di sicurezza che non devono regredire.
 
-[![CI](https://github.com/Nottra/atlas-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Nottra/atlas-ai/actions/workflows/ci.yml)
-[![E2E](https://github.com/Nottra/atlas-ai/actions/workflows/e2e.yml/badge.svg)](https://github.com/Nottra/atlas-ai/actions/workflows/e2e.yml)
-[![iOS Build](https://github.com/Nottra/atlas-ai/actions/workflows/ios-build.yml/badge.svg)](https://github.com/Nottra/atlas-ai/actions/workflows/ios-build.yml)
-[![Android APK](https://github.com/Nottra/atlas-ai/actions/workflows/android-apk.yml/badge.svg)](https://github.com/Nottra/atlas-ai/actions/workflows/android-apk.yml)
-[![CodeQL](https://github.com/Nottra/atlas-ai/actions/workflows/codeql.yml/badge.svg)](https://github.com/Nottra/atlas-ai/actions/workflows/codeql.yml)
+[![CI](https://github.com/nottra-dev/atlas-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/nottra-dev/atlas-ai/actions/workflows/ci.yml)
+[![E2E](https://github.com/nottra-dev/atlas-ai/actions/workflows/e2e.yml/badge.svg)](https://github.com/nottra-dev/atlas-ai/actions/workflows/e2e.yml)
+[![iOS Build](https://github.com/nottra-dev/atlas-ai/actions/workflows/ios-build.yml/badge.svg)](https://github.com/nottra-dev/atlas-ai/actions/workflows/ios-build.yml)
+[![Android APK](https://github.com/nottra-dev/atlas-ai/actions/workflows/android-apk.yml/badge.svg)](https://github.com/nottra-dev/atlas-ai/actions/workflows/android-apk.yml)
+[![CodeQL](https://github.com/nottra-dev/atlas-ai/actions/workflows/codeql.yml/badge.svg)](https://github.com/nottra-dev/atlas-ai/actions/workflows/codeql.yml)
 
 <p align="center">
   <a href="media/atlas-ai-demo.mp4"><img src="media/atlas-ai-poster.jpg" width="250" alt="Guarda il video demo di ATLAS AI"></a>
@@ -32,7 +32,7 @@ repository, trappole note e le regole di sicurezza che non devono regredire.
 
 | Dispositivo | Come |
 |---|---|
-| **Android (telefono/tablet)** | Scarica l'[APK release](https://github.com/Nottra/atlas-ai/releases/download/android-v3.4.0/ATLAS-AI-android.apk) (~90 MB), apri il file e consenti l'installazione da browser. |
+| **Android (telefono/tablet)** | Scarica l'[APK release](https://github.com/nottra-dev/atlas-ai/releases/download/android-v3.4.0/ATLAS-AI-android.apk) (~90 MB), apri il file e consenti l'installazione da browser. |
 | **iPhone / iPad** | Simulatore con Mac, firma gratuita (7 giorni) o TestFlight. Apple richiede una firma: **non esiste un'installazione iOS gratuita in 5 minuti**. |
 | **Tablet** | Stessa app: layout responsive a due colonne, rotazione portrait/landscape, nessuna build separata. |
 | **Sviluppo** | Backend + `npx expo start`; guida rapida in [`docs/QUICKSTART.md`](docs/QUICKSTART.md). |
@@ -43,7 +43,7 @@ Su un PC Windows pulito, PowerShell installa tutto: scarica il progetto, crea la
 venv, installa backend e frontend, prepara `.env` e costruisce la web app.
 
 ```powershell
-irm https://raw.githubusercontent.com/Nottra/atlas-ai/main/scripts/setup.ps1 | iex
+irm https://raw.githubusercontent.com/nottra-dev/atlas-ai/main/scripts/setup.ps1 | iex
 ```
 
 Se il progetto è già presente, doppio clic su **`setup.bat`** oppure:

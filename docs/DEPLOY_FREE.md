@@ -44,7 +44,7 @@ della stessa region. Non creare risorse a pagamento per aggirare il limite.
 sudo apt update && sudo apt upgrade -y
 sudo apt install -y python3.12 python3.12-venv python3-pip git curl
 
-git clone https://github.com/Nottra/atlas-ai.git
+git clone https://github.com/nottra-dev/atlas-ai.git
 cd atlas-ai/backend
 python3.12 -m venv venv
 . venv/bin/activate

@@ -6,7 +6,7 @@ dipendono dalla connessione e dal fatto che Python/Node siano già installati.
 ## La via più veloce: Android + backend già online
 
 1. Apri dal telefono questo link:
-   **[ATLAS-AI-android.apk](https://github.com/Nottra/atlas-ai/releases/download/android-v3.2.0/ATLAS-AI-android.apk)**
+   **[ATLAS-AI-android.apk](https://github.com/nottra-dev/atlas-ai/releases/download/android-v3.2.0/ATLAS-AI-android.apk)**
 2. Consenti l'installazione da browser e installa l'APK (release firmata, non debug).
 3. Apri ATLAS AI, scegli **io** e inserisci il PIN del tuo profilo. Su
    un'installazione nuova i PIN demo sono `0000`/`1111`/`2222`; sul backend
@@ -43,7 +43,7 @@ Prerequisiti: **Python 3.11–3.13**, **Node 22.13+**, Git. Chromium viene insta
 da Playwright.
 
 ```bash
-git clone https://github.com/Nottra/atlas-ai.git
+git clone https://github.com/nottra-dev/atlas-ai.git
 cd atlas-ai/backend
 python -m venv venv
 # Windows: .\venv\Scripts\activate
